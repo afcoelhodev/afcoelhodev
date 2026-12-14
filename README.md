@@ -29,7 +29,7 @@ Gosto de resolver problema de verdade e usar criatividade pra alcançar resultad
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,go,fastapi,django,flask,docker,git,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,docker,git,linux&theme=dark" />
 
 <br/><br/>
 
