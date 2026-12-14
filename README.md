@@ -76,21 +76,21 @@ Gosto de resolver problema de verdade e usar criatividade pra alcançar resultad
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=afcoelhodev&theme=react-dark&hide_border=true&bg_color=0D1117&color=2ECC71&line=2ECC71&point=FFFFFF&area=true&area_color=2ECC71" width="90%" />
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=afcoelhodev&theme=react-dark&hide_border=true&bg_color=0D1117&color=2ECC71&line=2ECC71&point=FFFFFF&area=true&area_color=2ECC71" width="90%" /> -->
 
 </div>
 
 <br/>
 
-## `>` Trophies
 
-<div align="center">
+<!-- ## `>` Trophies
+ <div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=afcoelhodev&theme=onedark&no-frame=true&margin-w=10&column=4" />
 
 </div>
 
-<br/>
+<br/> -->
 
 ## `>` Vamos conectar
 
